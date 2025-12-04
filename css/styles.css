@@ -1,0 +1,115 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f8f8;
+    text-align: center;
+    padding-top: 50px;
+}
+
+img {
+    display: block;
+    width: 500px; 
+    height: auto; 
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 20px;
+}
+
+header{ 
+    background: #ffd5d5; 
+    color: white; 
+    text-align: center; 
+    padding: 20px 0; 
+}
+
+nav{ 
+    background: #FFCCB3; 
+    padding: 15px 0; 
+    text-align: center; 
+}
+
+nav a{ 
+    margin: 0 20px; 
+    text-decoration: none; 
+    color: #6B4F4F; 
+    font-weight: bold; 
+    font-size: 16px; 
+}
+
+nav a:hover{ 
+    color: #FF6F61; 
+}
+
+footer{ 
+    background: #FFB3B3; 
+    color: white; 
+    text-align: center; 
+    padding: 15px 0; 
+    margin-top: 20px; 
+}
+
+.table {
+    width: 60%;
+    margin: 20px auto;
+    text-align: center;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.table th, .table td {
+    padding: 12px;
+    font-size: 16px;
+}
+
+.table thead {
+    background-color: #ff69b4;
+    color: white;
+}
+
+.table tr:hover {
+    background-color: #f1f1f1;
+}
+
+.circle {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: #ff69b4; 
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.circle {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: #ff69b4; 
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 20px;
+}
+.offer-details {
+    margin-top: 30px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 80%;
+    margin: 0 auto;
+}
+.offer-details h2 {
+    color: #ff69b4;
+}
